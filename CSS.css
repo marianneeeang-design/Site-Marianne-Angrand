@@ -1,0 +1,92 @@
+html, body {
+        margin: 0;
+        padding: 0;
+
+}
+title {
+         font-size: 200%;
+         color: pink;
+         text-align: justify;
+}
+body {
+        background-color: #F9FC90;
+        font-family: Serif;
+        font-size: 120%;
+        margin: 15px;
+        text-align: justify;
+        color: #E83FAF;
+}
+h1 {
+         font-size: 240%;
+         color: pink;
+         text-align: center;
+         font-family: Snell Roundhand, cursive;
+}
+h3 {
+         font-size: 100%;
+         color: black;
+         text-align: justify;
+}
+h4 {
+         font-size: 170%;
+         font-weight: 800;
+         color: pink;
+         text-align: justify;
+}
+
+h1.veryimportant
+{ background-color: #CC23CC;
+text-align: center; 
+padding-top: 1px;
+padding: 0px;
+} 
+
+h1.important
+{background-color=orange;}
+.green {color: green;}
+h2 {
+        font-size: 150%;
+        color: #F794D1;
+        padding-left: 0px;
+        text-align: justify;
+
+}
+p, ul, li, td {
+         color: #E83FAF;
+         text-align: justify;
+         padding-left: 0px;
+
+}
+a: link {
+         color: #CC23CC;
+         text-decoration: underline;
+}
+a:visited {
+         color: gray:
+} a: hover { color: red; text-decoration: none;
+}
+a:active, a: focus {
+color: red;
+}
+
+<style>
+  nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #555;
+    padding: 0.5em;
+  }
+  nav a {
+    text-decoration: none;
+    color: pink;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+  }
+  nav a:hover { background-color: #777; }
+
+  @media (max-width: 600px) {
+    nav { flex-direction: column; align-items: center; }
+    nav a { margin: 0.5em 0; }
+  }
+</style>
