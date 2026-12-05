@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Marianne Angrand">
+  <link href="CSS.css" rel="stylesheet">
+  <title>Cats &amp; Dogs</title>
+  <script>
+    function DisplayAnimal() {
+      let d1 = document.getElementById("d1");
+      let d2 = document.getElementById("d2");
+      if (document.qcm1.choix[0].checked) {
+        d1.style.display = "block";
+        d2.style.display = "none";
+      } else if (document.qcm1.choix[1].checked) {
+        d1.style.display = "none";
+        d2.style.display = "block";
+      }
+    }
+  </script>
+</head>
+<body>
+  <h1 class="veryimportant">Marianne Angrand</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Projects.html">Projects</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+
+  <h2>Cats &amp; Dogs</h2>
+  <form name="qcm1">
+    <b>Question:</b> Do you prefer cats or dogs??<br>
+    <input type="radio" name="choix" onclick="DisplayAnimal()"> cats;
+    <input type="radio" name="choix" onclick="DisplayAnimal()"> dogs;
+    <input type="button" value="check" onclick="DisplayAnimal()">
+  </form>
+
+  <div id="d1">
+    <img src="cat.jpg" alt="A kitten" width="300"><br>
+    Cats
+  </div>
+  <div id="d2">
+    <img src="dog.jpg" alt="A puppy" width="300"><br>
+    Dogs
+  </div>
+
+  <script src="footer.js"></script>
+</body>
+</html>
